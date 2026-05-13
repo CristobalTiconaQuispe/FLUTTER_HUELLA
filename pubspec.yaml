@@ -1,0 +1,24 @@
+name: app
+description: Aplicación empresarial Flutter con arquitectura limpia y autenticación por roles.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Provider: Manejo de estado simple y escalable.
+  # Es mantenido por el equipo de Flutter y es ideal para apps medianas.
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
